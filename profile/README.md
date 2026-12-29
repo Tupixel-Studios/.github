@@ -2,6 +2,7 @@
 
 <p align="center">
   <a href="https://tupixel-studio.itch.io/dorminou"><img src="https://img.shields.io/badge/Jogar_Dorminou-e0523f?style=for-the-badge" alt="Jogar Dorminou"></a>
+  <a href="https://www.linkedin.com/company/tupixel-studios"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
 </p>
 
 <a href="https://tupixel-studio.itch.io/dorminou"><img src="assets/dorminou.svg" alt="Dorminou: dominó brasileiro com poderes, em pré-alfa. Jogar de graça no navegador" width="100%"></a>
